@@ -20,3 +20,10 @@ if [[ -f "$HOME/.dotfiles/runs/ghostty-config" ]]; then
     echo "Ghostty config copied successfully."
 
 fi
+
+# Copy custom ghostty theme
+if [[ -f "$HOME/.dotfiles/runs/ghostty-theme" ]]; then
+    mkdir -p "$HOME/.config/ghostty/themes"
+    cp "$HOME/.dotfiles/runs/ghostty-theme" "$HOME/.config/ghostty/themes/Zed One Dark"
+    echo "Ghostty theme copied successfully."
+fi
