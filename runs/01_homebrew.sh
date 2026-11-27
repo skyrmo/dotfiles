@@ -25,12 +25,12 @@ brew install git \
 
 # Install applications via Homebrew Cask
 brew install --cask spotify \
-    brave-browser \
     ogdesign-eagle \
     obsidian \
     ghostty \
     zed \
-    nordvpn
+    nordvpn \
+    brave-origin
 
 
 echo "Finished installing Homebrew & apps."
