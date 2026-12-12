@@ -4,6 +4,9 @@
   // ==========================================================================
 
   // Opening a folder with the `zed` CLI opens a new window.
+  "minimap": {
+    "show": "never"
+  },
   "cli_default_open_behavior": "new_window",
   // Trust every folder, so the settings in a project's .zed/ folder apply without asking.
   "session": {
@@ -20,6 +23,7 @@
   // ==========================================================================
 
   "theme": "One Dark",
+  "use_display_p3": true,
 
   // Editor text.
   "buffer_font_family": "JetBrains Mono",
@@ -116,12 +120,14 @@
       "horizontal": true,
       "vertical": true
     },
+
     // Markers drawn on the scrollbar.
-    "selected_symbol": true,
-    "diagnostics": "error",
+    "selected_symbol": false,
+    "diagnostics": "none",
     "cursors": false,
     "git_diff": false,
-    "search_results": false
+    "search_results": false,
+    "selected_text": false
   },
 
   // Bar above the editor.
@@ -183,7 +189,7 @@
     "starts_open": true,
     "button": true,
     "hide_root": true,
-    "hide_hidden": true,
+    "hide_hidden": false,
     "hide_gitignore": false,
     "auto_reveal_entries": true,
     "auto_fold_dirs": true,
@@ -218,7 +224,7 @@
   },
 
   "terminal": {
-    "dock": "bottom",
+    "dock": "right",
     "button": true,
     "font_family": "TX-02 Condensed",
     "font_size": 15,
@@ -239,8 +245,13 @@
 
   "git": {
     // Only mark changes in files git already tracks.
+    "show_stage_restore_buttons": true,
+    "hunk_style": "staged_hollow",
+    "enable_diff": true,
+    "enable_status": true,
     "git_gutter": "tracked_files",
     "inline_blame": {
+      "show_commit_summary": false,
       "enabled": false
     },
     "blame": {
